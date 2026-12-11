@@ -1,0 +1,6 @@
+# Contas fictícias para laboratório local
+ftp_teste
+aluno_lab
+operador_demo
+usuario_web
+conta_smb_demo

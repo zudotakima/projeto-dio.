@@ -1,0 +1,7 @@
+# Senhas fictícias fracas; somente para laboratório próprio
+123456
+senha
+admin123
+qwerty
+teste123
+welcome1
